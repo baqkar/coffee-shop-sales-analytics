@@ -90,9 +90,9 @@
 
 ## Структура репозитория
 
-- `coffee_shop_sales_analytics.ipynb` — аналитический ноутбук.
-- `Coffee_Shop_Sales.xlsx` — исходный датасет.
-- `requirements.txt` — зависимости проекта.
+- `coffee_shop_sales_analytics.ipynb` - аналитический ноутбук.
+- `Coffee_Shop_Sales.xlsx` - исходный датасет.
+- `requirements.txt` - зависимости проекта.
 
 ## Запуск проекта
 
